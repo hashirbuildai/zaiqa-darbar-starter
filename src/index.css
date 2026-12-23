@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+
+  --color-charcoal-950: #12110F;
+  --color-charcoal-900: #1A1815;
+  --color-charcoal-850: #211E1A;
+  --color-charcoal-800: #2A2621;
+  --color-charcoal-700: #3A342D;
+
+  --color-ivory-50: #FAF6EE;
+  --color-ivory-100: #F5F0E6;
+  --color-stone-300: #CFC7B8;
+  --color-stone-400: #B5AC9D;
+  --color-stone-500: #9A9285;
+
+  --color-saffron-400: #F0B95C;
+  --color-saffron-500: #E3A03B;
+  --color-saffron-600: #C48224;
+  --color-whatsapp: #1F8A4C;
+  --color-whatsapp-hover: #1A7540;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-charcoal-950);
+    color: var(--color-ivory-100);
+    letter-spacing: 0.01em;
+    color-scheme: dark;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+}
+
+@keyframes fadeUpIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInSoft {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes viewEnter {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeUpIn 0.65s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-fade-up-delay-1 {
+  animation: fadeUpIn 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.08s both;
+}
+
+.animate-fade-up-delay-2 {
+  animation: fadeUpIn 0.75s cubic-bezier(0.16, 1, 0.3, 1) 0.16s both;
+}
+
+.animate-fade-in-soft {
+  animation: fadeInSoft 0.5s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-view-enter {
+  animation: viewEnter 0.4s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-up,
+  .animate-fade-up-delay-1,
+  .animate-fade-up-delay-2,
+  .animate-fade-in-soft,
+  .animate-view-enter {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  html {
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Zaiqa Darbar Restaurant",
+  "description": "Authentic Lahori fine dining on Main Boulevard, Gulberg III, Lahore. Explore our signature karahi, charcoal BBQ, dum biryani, and order effortlessly via WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
